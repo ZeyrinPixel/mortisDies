@@ -4,7 +4,7 @@ A singleplayer-only Minecraft **1.21.1** **NeoForge** mod inspired by Re:Zero th
 
 ## Requirements
 - **Minecraft**: `1.21.1`
-- **NeoForge**: `21.1.268+` (probably, developed with `21.1.268`)
+- **NeoForge**: `21.1.x` (developed with `21.1.268`)
 - **Java**: **Java 21 JDK**
 
 ## Building from Source
