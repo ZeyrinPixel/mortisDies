@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.ersatzkei.mortisdies.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ChunkMapMixin",
+    "GameRendererMixin",
+    "MinecraftMixin",
+    "MinecraftServerMixin",
+    "MouseHandlerMixin",
+    "PersistentEntitySectionManagerMixin",
+    "RegionFileMixin",
+    "ServerChunkCacheMixin",
+    "SoundEngineMixin",
+    "SoundManagerAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
